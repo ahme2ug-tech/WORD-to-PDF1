@@ -1,0 +1,14 @@
+{
+  "name": "word-to-pdf",
+  "version": "1.0.0",
+  "description": "Word (.doc/.docx) to PDF converter using LibreOffice headless",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^7.1.0",
+    "multer": "^2.0.2"
+  }
+}
